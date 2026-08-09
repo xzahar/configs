@@ -1,0 +1,11 @@
+font_family JetBrains Mono Nerd Font
+font_size 17
+background_opacity 0.9
+
+cursor_shape beam
+cursor_trail 1
+window_margin 13
+
+confirm_os_window_close 0
+
+shell fish
