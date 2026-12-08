@@ -1,6 +1,10 @@
 --1 темы
 require("plugins.kanagawa-paper")
-vim.cmd.colorscheme('kanagawa-paper')
+require("plugins.everforest")
+require("plugins.kanagawa")
+require("plugins.rose-pine")
+require("plugins.tokyonight")
+vim.cmd.colorscheme('rose-pine')
 
 --2 mason
 require("plugins.mason")

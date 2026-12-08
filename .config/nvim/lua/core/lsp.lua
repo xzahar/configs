@@ -1,8 +1,11 @@
 vim.lsp.enable({
 	"clangd",
 	"lua_ls",
-	"pyright",
 	"rust-analyzer",
+	"json-lsp",
+	"pyright",
+	"remark_ls",
+	"asm-lsp",
 })
 
 vim.diagnostic.config({ virtual_text = true })

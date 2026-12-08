@@ -6,7 +6,7 @@ local highlight_group = ag('YankHighlight', { clear = true })
 vim.api.nvim_create_autocmd('TextYankPost', {
 	pattern = '*',
 	callback = function()
-		vim.highlight.on_yank({ timeout = 170 })
+		vim.highlight.on_yank({ timeout = 185 })
 	end,
 	group = highlight_group,
 })

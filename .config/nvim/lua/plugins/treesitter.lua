@@ -4,7 +4,7 @@ vim.pack.add({
 })
 
 require('nvim-treesitter').setup({
-ensure_installed = { "c", "cpp", "python", "lua", "rust" },
+ensure_installed = { "c", "cpp", "python", "lua", "rust", "json" },
   auto_install = true, -- устанавливать парсеры автоматически (требует tree-sitter cli/интернет)
   highlight = {
     enable = true,

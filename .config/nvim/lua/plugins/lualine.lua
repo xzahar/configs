@@ -4,7 +4,7 @@ vim.pack.add({
 })
 
 require("lualine").setup({
-	theme = 'auto',
+	theme = 'light',
 	options = {
 		component_separators = "|",
 		section_separators = "",
