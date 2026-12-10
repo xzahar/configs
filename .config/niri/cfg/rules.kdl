@@ -1,0 +1,59 @@
+//==============
+workspace "1"{}
+window-rule{
+	match app-id="kitty"
+	open-on-workspace "1"
+	background-effect {
+        blur true
+    }
+}
+//==============
+workspace "2"{}
+window-rule{
+	match app-id="firefox"
+	match app-id="zen"
+	open-on-workspace "2"
+	open-maximized true 
+}
+//==============
+workspace "3"{}
+window-rule {
+	match app-id="Happ"
+	open-on-workspace "3"
+}
+//==============
+workspace "4"{}
+window-rule {
+	match app-id="telegram"
+	match app-id="org.mozilla.Thunderbird"
+    match app-id="md.obsidian.Obsidian"
+	match app-id="ONLYOFFICE"
+	open-on-workspace "4"
+	open-maximized true 
+} 
+//==============
+workspace "5"{}
+window-rule {
+	match app-id="steam"
+	open-on-workspace "5"
+	open-maximized true 
+}
+//==============
+workspace "6"{}
+window-rule {
+	//open-on-workspace "6"
+}
+//==============
+workspace "7"{}
+window-rule {
+	//open-on-workspace "7"
+} 
+
+window-rule {
+    geometry-corner-radius 0 // Set every window radius to 20
+    clip-to-geometry true
+}
+layer-rule {
+    match namespace="^noctalia-wallpaper*"
+    place-within-backdrop true
+}

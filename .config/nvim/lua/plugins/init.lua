@@ -4,7 +4,7 @@ require("plugins.everforest")
 require("plugins.kanagawa")
 require("plugins.rose-pine")
 require("plugins.tokyonight")
-vim.cmd.colorscheme('rose-pine')
+vim.cmd.colorscheme('everforest')
 
 --2 mason
 require("plugins.mason")
