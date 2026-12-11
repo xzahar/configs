@@ -1,0 +1,20 @@
+[mgr]
+show_hidden = true
+sort_by = "natural"
+sort_sensitive = false
+sort_reverse = false
+sort_dir_first = true
+ratio = [1, 1, 4]
+
+[preview]
+max_width = 1200
+max_height = 1500
+image_filter = "lanczos3"
+image_quality = 85
+wrap = "yes"
+
+[opener]
+
+play = [
+    { run = 'mpv "$@"', orphan = true, desc = "Play media" },
+]

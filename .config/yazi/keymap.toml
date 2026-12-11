@@ -1,0 +1,31 @@
+[[mgr.prepend_keymap]]
+on   = [ "g", "h" ]
+run  = "cd ~"
+desc = "Go to home"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "c" ]
+run  = "cd ~/.config"
+desc = "Go to ~/.config"
+
+# Использование fzf прямо внутри Yazi
+[[mgr.prepend_keymap]]
+on   = [ "f" ]
+run  = "plugin fzf"
+desc = "Jump with fzf"
+
+# Умный поиск с ripgrep
+[[mgr.prepend_keymap]]
+on   = [ "F" ]
+run  = "plugin fzf --args='live_grep'"
+desc = "Live grep in directory"
+
+[[mgr.prepend_keymap]]
+on   = [ "<Enter>" ]
+run  = "plugin smart-enter"
+desc = "Enter dir or open file"
+
+[[mgr.prepend_keymap]]
+on   = [ "l" ]
+run  = "plugin smart-enter"
+desc = "Enter dir or open file"
