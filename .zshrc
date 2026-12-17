@@ -43,22 +43,19 @@ eval "$(zoxide init zsh)"
 # ==============================================================================
 # ALIASES
 # ==============================================================================
-alias -g p="pacman"
-alias -g nv="nvim"
+alias -g pac="pacman"
 #non_repo_apps
+alias -g tweakpng='~/Downloads/tweakpng-1.4.6/x86/tweakpng.exe'
+alias -g decode_spaces='~/Documents/Projects/decode_spaces/target/release/decode_spaces'
 alias -g melonds="Documents/melonDS/build/melonDS"
 alias -g urlfinder="go/bin/urlfinder"
 #ls aliases
 alias -g l='lsd'
 alias -g ll='lsd -l'
-alias -g lh='lsd -lh'
-alias -g la='lsd -a'
-alias -g lla='lsd -lha'
+alias -g la='lsd -lha'
 #other aliases
 alias zshconfig="nvim ~/.zshrc"
-alias -g c='z'
-alias -g tweakpng='~/Downloads/tweakpng-1.4.6/x86/tweakpng.exe'
-alias -g decode_spaces='~/Documents/Projects/decode_spaces/target/release/decode_spaces'
+##alias -g c='z'
 alias -g oc='opencode'
 alias -g vortix='sudo vortix'
 

@@ -2,7 +2,7 @@
 vim.keymap.set("n", "<leader>so", ":source %<CR>")
 
 --Вызов netrw
-vim.keymap.set("n", "<leader>e", ":Explore<CR>")
+--vim.keymap.set("n", "<leader>e", ":Explore<CR>")
 
 --Форматирование файла с помощью lsp
 local opts = { noremap = true, silent = true }
@@ -28,3 +28,14 @@ end, { desc = 'Вставить Lorem Ipsum' })
 
 --Вызов Mason
 vim.keymap.set("n", "<leader>mas", ":Mason<CR>")
+
+--Вызов yazi
+vim.keymap.set({ "n", "v" }, "<leader>e", "<cmd>Yazi<cr>", { desc = 'Open yazi at the current file' })
+vim.api.nvim_create_autocmd("UIEnter", {
+  callback = function()
+    require("yazi").setup({
+      open_for_directories = true,
+    })
+  end,
+})
+

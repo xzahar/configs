@@ -4,7 +4,8 @@ require("plugins.everforest")
 require("plugins.kanagawa")
 require("plugins.rose-pine")
 require("plugins.tokyonight")
-vim.cmd.colorscheme('everforest')
+require("plugins.breeze")
+vim.cmd.colorscheme('kanagawa-paper')
 
 --2 mason
 require("plugins.mason")
@@ -26,3 +27,9 @@ require("plugins.colorizer")
 
 --8 ruscmd
 require("plugins.ruscmd")
+
+--9 obsidian
+require("plugins.obsidian")
+
+--10 yazi
+require("plugins.yazi")

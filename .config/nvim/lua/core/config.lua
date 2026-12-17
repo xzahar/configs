@@ -11,11 +11,13 @@ vim.opt.cursorline = true
 vim.opt.autochdir = true
 vim.opt.showmode = false
 vim.opt.ic = false
-vim.opt.cmdheight = 0
+vim.opt.cmdheight = 1
 
 vim.g.mapleader = " "
 
 --netrw config
 vim.g.netrw_banner = 0
 vim.g.netrw_keepdir = 0
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
 
